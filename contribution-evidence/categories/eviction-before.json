@@ -1,0 +1,33 @@
+{
+  "python": "3.13.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "panel": "1.12.0rc4.post1.dev51+g2f6ef2517",
+  "repeats": 3,
+  "note": "Local disk measurements with tracemalloc enabled; not a CI timing threshold.",
+  "results": [
+    {
+      "entries": 16,
+      "payload_bytes": 262144,
+      "reference": {
+        "median_seconds": 0.40182400000003327,
+        "peak_bytes": 4226971
+      },
+      "current": {
+        "median_seconds": 0.39295540000011897,
+        "peak_bytes": 4225579
+      }
+    },
+    {
+      "entries": 64,
+      "payload_bytes": 262144,
+      "reference": {
+        "median_seconds": 1.5416484000002129,
+        "peak_bytes": 16820579
+      },
+      "current": {
+        "median_seconds": 1.5837610999997196,
+        "peak_bytes": 16814043
+      }
+    }
+  ]
+}
